@@ -12,3 +12,9 @@
 {"message": {"message_id": 500, "topic": "t", "payload": "dlq_test", "partition": 0}, "offset": 0, "partition": 0, "retry_count": 2, "consumer_id": "C1", "timestamp": 1793447333.766312}
 {"message": {"message_id": 501, "topic": "t", "payload": "dlq_offset", "partition": 0}, "offset": 7, "partition": 0, "retry_count": 2, "consumer_id": "C1", "timestamp": 1793721198.75699}
 {"message": {"message_id": 500, "topic": "t", "payload": "dlq_test", "partition": 0}, "offset": 0, "partition": 0, "retry_count": 2, "consumer_id": "C1", "timestamp": 1793721198.7614472}
+{"message": {"message_id": 501, "topic": "t", "payload": "dlq_offset", "partition": 0}, "offset": 7, "partition": 0, "retry_count": 2, "consumer_id": "C1", "timestamp": 1794127822.220974}
+{"message": {"message_id": 500, "topic": "t", "payload": "dlq_test", "partition": 0}, "offset": 0, "partition": 0, "retry_count": 2, "consumer_id": "C1", "timestamp": 1794127822.2238994}
+{"message": {"message_id": 501, "topic": "t", "payload": "dlq_offset", "partition": 0}, "offset": 7, "partition": 0, "retry_count": 2, "consumer_id": "C1", "timestamp": 1794127860.85876}
+{"message": {"message_id": 500, "topic": "t", "payload": "dlq_test", "partition": 0}, "offset": 0, "partition": 0, "retry_count": 2, "consumer_id": "C1", "timestamp": 1794127860.8604035}
+{"message": {"message_id": 501, "topic": "t", "payload": "dlq_offset", "partition": 0}, "offset": 7, "partition": 0, "retry_count": 2, "consumer_id": "C1", "timestamp": 1794127889.4191165}
+{"message": {"message_id": 500, "topic": "t", "payload": "dlq_test", "partition": 0}, "offset": 0, "partition": 0, "retry_count": 2, "consumer_id": "C1", "timestamp": 1794127889.4207778}
